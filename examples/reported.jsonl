@@ -1,0 +1,8 @@
+{"type":"budget","schema":"eval-ledger/v1","run":"vendor","workload":"parcel-v1","cases":["map","label"],"limits":{"model":{"unit":"tokens","calls":[1,3],"usage":[0,100]},"tool":{"unit":"ticks","calls":[1,2],"usage":[0,15]}}}
+{"type":"call","run":"vendor","id":"a","case":"map","kind":"model","retry_of":null}
+{"type":"usage","run":"vendor","id":"a","source":"reported","unit":"tokens","value":40}
+{"type":"call","run":"vendor","id":"b","case":"map","kind":"tool","retry_of":null}
+{"type":"usage","run":"vendor","id":"b","source":"counter","unit":"ticks","start":0,"stop":12,"value":12}
+{"type":"call","run":"vendor","id":"c","case":"label","kind":"model","retry_of":null}
+{"type":"usage","run":"vendor","id":"c","source":"reported","unit":"tokens","value":50}
+{"type":"end","run":"vendor","calls":3}

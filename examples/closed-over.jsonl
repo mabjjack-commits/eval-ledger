@@ -1,0 +1,8 @@
+{"type":"budget","schema":"eval-ledger/v1","run":"closed-over","workload":"parcel-v1","cases":["map","label"],"limits":{"model":{"unit":"bytes","calls":[1,2],"usage":[0,100]},"tool":{"unit":"ticks","calls":[1,1],"usage":[0,15]}}}
+{"type":"call","run":"closed-over","id":"a","case":"map","kind":"model","retry_of":null}
+{"type":"usage","run":"closed-over","id":"a","source":"counter","unit":"bytes","start":0,"stop":40,"value":40}
+{"type":"call","run":"closed-over","id":"b","case":"map","kind":"tool","retry_of":null}
+{"type":"usage","run":"closed-over","id":"b","source":"counter","unit":"ticks","start":0,"stop":12,"value":12}
+{"type":"call","run":"closed-over","id":"c","case":"label","kind":"model","retry_of":null}
+{"type":"usage","run":"closed-over","id":"c","source":"counter","unit":"bytes","start":40,"stop":90,"value":50}
+{"type":"end","run":"closed-over","calls":4}

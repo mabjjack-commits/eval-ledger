@@ -1,0 +1,8 @@
+{"type":"budget","schema":"eval-ledger/v1","run":"gap-conflict","workload":"parcel-v1","cases":["map","label"],"limits":{"model":{"unit":"bytes","calls":[1,3],"usage":[0,100]},"tool":{"unit":"ticks","calls":[1,2],"usage":[0,15]}}}
+{"type":"call","run":"gap-conflict","id":"a","case":"map","kind":"model","retry_of":null}
+{"type":"usage","run":"gap-conflict","id":"a","source":"counter","unit":"bytes","start":1,"stop":41,"value":40}
+{"type":"call","run":"gap-conflict","id":"b","case":"map","kind":"tool","retry_of":null}
+{"type":"usage","run":"gap-conflict","id":"b","source":"counter","unit":"ticks","start":1,"stop":13,"value":12}
+{"type":"call","run":"gap-conflict","id":"c","case":"label","kind":"model","retry_of":null}
+{"type":"usage","run":"gap-conflict","id":"c","source":"counter","unit":"bytes","start":41,"stop":91,"value":50}
+{"type":"end","run":"gap-conflict","calls":4}
